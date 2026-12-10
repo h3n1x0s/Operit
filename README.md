@@ -245,3 +245,6 @@ The main code in this repository is licensed under [GNU LGPL v3 (LGPL-3.0-only)]
 <div align="center">
   <sub>Made with ❤️ by the Operit Team</sub>
 </div>
+
+Adding a resource that may be helpful:
+https://example.com/resource
